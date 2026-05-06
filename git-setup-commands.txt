@@ -1,0 +1,62 @@
+# Git Setup Commands for Portfolio Project
+# Run these commands in Git Bash (not PowerShell)
+
+# 1. Navigate to your project directory
+cd "c:\Users\cevel\new one"
+
+# 2. Initialize Git repository
+git init
+
+# 3. Configure Git (if not already configured)
+git config --global user.name "BAKOMEJE N NOEL"
+git config --global user.email "bakomeje.noel@example.com"
+
+# 4. Create .gitignore file
+echo "# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Production build
+/build
+
+# Testing
+/coverage
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db" > .gitignore
+
+# 5. Add all files to staging
+git add .
+
+# 6. Make initial commit
+git commit -m "Initial commit: Portfolio website for BAKOMEJE N NOEL"
+
+# 7. Add remote repository (optional - if you have GitHub)
+# git remote add origin https://github.com/yourusername/portfolio.git
+
+# 8. Push to remote (optional)
+# git push -u origin main
+
+# 9. Check status
+git status
+
+# 10. View commit history
+git log --oneline
